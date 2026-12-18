@@ -1,11 +1,11 @@
 {
   "name": "codekeeper-memory",
   "displayName": "CodeKeeper Memory",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "זיכרון מתמשך ל-Claude מעל CodeKeeper. הוראות סוכן שנטענות בפתיחת כל סשן, וגישה לאוספים, לקבצים ולפתקים דרך שרת ה-MCP הקיים.",
   "author": {
     "name": "אמיר חיים בירון",
-    "url": "https://codekeeper-webapp.onrender.com"
+    "url": "https://codekeeper.dev"
   },
   "repository": "https://github.com/amirbiron/codekeeper-plugin",
   "license": "MIT",
